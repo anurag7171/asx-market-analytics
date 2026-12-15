@@ -4,40 +4,40 @@
 
 | sector_name            | companies | avg_1y_return_pct | best_pct | worst_pct |
 | ---------------------- | --------- | ----------------- | -------- | --------- |
-| Utilities              | 7         | 8.99              | 34.14    | -2.96     |
-| Information Technology | 7         | 7.33              | 103.61   | -45.73    |
-| Industrials            | 23        | 7.28              | 49.35    | -39.34    |
-| Energy                 | 11        | 5.12              | 56.47    | -63.96    |
-| Financials             | 36        | 3.95              | 55.62    | -72.05    |
-| Materials              | 47        | 3.51              | 72.09    | -70.54    |
-| Consumer Staples       | 7         | 3.27              | 36.69    | -32.58    |
-| Healthcare             | 16        | -8.65             | 55.79    | -55.53    |
+| Information Technology | 7         | 10.41             | 113.17   | -44.67    |
+| Utilities              | 7         | 7.71              | 23.68    | -5.17     |
+| Industrials            | 23        | 5.9               | 46.68    | -41.2     |
+| Energy                 | 11        | 4.63              | 49.55    | -57.63    |
+| Consumer Staples       | 7         | 3.47              | 31.69    | -31.26    |
+| Financials             | 36        | 3.05              | 50.1     | -72.35    |
+| Materials              | 47        | 1.4               | 62.05    | -72.4     |
+| Healthcare             | 16        | -7.61             | 61.03    | -55.25    |
 
 ### Q2. Top 10 performers over the last year (RANK across the index)
 
 | rank | code | company_name           | sector_name            | one_year_return_pct |
 | ---- | ---- | ---------------------- | ---------------------- | ------------------- |
-| 1    | CDA  | Codan                  | Information Technology | 103.6               |
-| 2    | ALK  | Alkane Resources       | Materials              | 72.1                |
-| 3    | STO  | Santos                 | Energy                 | 56.5                |
-| 4    | RHC  | Ramsay Health Care     | Healthcare             | 55.8                |
-| 5    | QBE  | QBE Insurance          | Financials             | 55.6                |
-| 6    | WAF  | West African Resources | Materials              | 53.7                |
-| 7    | PDI  | Predictive Discovery   | Materials              | 53.3                |
-| 8    | BSL  | BlueScope              | Materials              | 53.2                |
+| 1    | CDA  | Codan                  | Information Technology | 113.2               |
+| 2    | ALK  | Alkane Resources       | Materials              | 62.0                |
+| 3    | RHC  | Ramsay Health Care     | Healthcare             | 61.0                |
+| 4    | BSL  | BlueScope              | Materials              | 52.3                |
+| 5    | WAF  | West African Resources | Materials              | 51.5                |
+| 6    | QBE  | QBE Insurance          | Financials             | 50.1                |
+| 7    | STO  | Santos                 | Energy                 | 49.5                |
+| 8    | CPU  | Computershare          | Information Technology | 49.4                |
 
 ### Q3. Most volatile stocks — annualised volatility from daily returns (LAG + CTE)
 
 | code | trading_days | annual_volatility_pct |
 | ---- | ------------ | --------------------- |
-| 4DX  | 255          | 105.6                 |
-| CTD  | 255          | 99.8                  |
-| EOS  | 255          | 95.9                  |
-| TUA  | 255          | 93.2                  |
-| ZIP  | 255          | 88.5                  |
-| DRO  | 255          | 85.4                  |
-| NXT  | 255          | 81.9                  |
-| OBM  | 255          | 81.3                  |
+| 4DX  | 254          | 105.1                 |
+| CTD  | 254          | 100.0                 |
+| TUA  | 254          | 93.4                  |
+| EOS  | 254          | 91.7                  |
+| ZIP  | 254          | 88.9                  |
+| DRO  | 254          | 85.0                  |
+| NXT  | 254          | 82.2                  |
+| OBM  | 254          | 81.6                  |
 
 ### Q4. Biggest single-day moves using LAG (adjusted, so splits don't show up)
 
@@ -56,27 +56,27 @@
 
 | sector_name            | stocks_above_50d_ma |
 | ---------------------- | ------------------- |
-| Materials              | 26                  |
-| Financials             | 18                  |
-| Industrials            | 17                  |
-| Real Estate            | 11                  |
-| Healthcare             | 7                   |
-| Communication Services | 7                   |
+| Materials              | 24                  |
+| Industrials            | 19                  |
+| Financials             | 17                  |
+| Real Estate            | 14                  |
+| Healthcare             | 9                   |
+| Communication Services | 8                   |
+| Consumer Discretionary | 7                   |
 | Utilities              | 6                   |
-| Energy                 | 6                   |
 
 ### Q6. 52-week high proximity — how far each stock sits below its yearly peak
 
 | code | company_name           | sector_name            | high_52w | latest_price | pct_below_high |
 | ---- | ---------------------- | ---------------------- | -------- | ------------ | -------------- |
-| TUA  | Tuas                   | Communication Services | 7.64     | 1.49         | -80.5          |
-| LTR  | Liontown Resources     | Materials              | 2.64     | 0.52         | -80.3          |
-| DYL  | Deep Yellow            | Energy                 | 2.91     | 0.67         | -77.1          |
-| GQG  | GQG Partners           | Financials             | 1.75     | 0.43         | -75.5          |
-| DRO  | Droneshield            | Industrials            | 4.74     | 1.28         | -73.0          |
-| CIA  | Champion Iron          | Materials              | 6.59     | 1.78         | -72.9          |
-| CTD  | Corporate Travel Manag | Consumer Discretionary | 16.07    | 4.75         | -70.4          |
-| 4DX  | 4DMedical              | Healthcare             | 6.8      | 2.13         | -68.7          |
+| LTR  | Liontown Resources     | Materials              | 2.64     | 0.52         | -80.4          |
+| TUA  | Tuas                   | Communication Services | 7.64     | 1.51         | -80.2          |
+| GQG  | GQG Partners           | Financials             | 1.75     | 0.43         | -75.2          |
+| CIA  | Champion Iron          | Materials              | 6.59     | 1.67         | -74.6          |
+| DYL  | Deep Yellow            | Energy                 | 2.91     | 0.75         | -74.2          |
+| DRO  | Droneshield            | Industrials            | 4.74     | 1.35         | -71.5          |
+| CTD  | Corporate Travel Manag | Consumer Discretionary | 16.07    | 4.91         | -69.4          |
+| 4DX  | 4DMedical              | Healthcare             | 6.8      | 2.1          | -69.2          |
 
 ### Q7. Maximum drawdown per stock — running peak (window MAX) then deepest trough
 
@@ -95,37 +95,37 @@
 
 | sector_name            | avg_daily_turnover_m_a |
 | ---------------------- | ---------------------- |
-| Information Technology | 50.18                  |
-| Materials              | 49.73                  |
-| Financials             | 46.63                  |
-| Energy                 | 44.19                  |
-| Healthcare             | 36.97                  |
-| Consumer Staples       | 33.07                  |
-| Communication Services | 28.12                  |
-| Consumer Discretionary | 27.72                  |
+| Information Technology | 49.96                  |
+| Materials              | 49.65                  |
+| Financials             | 46.56                  |
+| Energy                 | 44.23                  |
+| Healthcare             | 36.94                  |
+| Consumer Staples       | 33.26                  |
+| Communication Services | 28.08                  |
+| Consumer Discretionary | 27.52                  |
 
 ### Q9. Risk-adjusted return by sector — return per unit of volatility
 
 | sector_name            | avg_return_pct | avg_volatility_pct | return_per_unit_risk |
 | ---------------------- | -------------- | ------------------ | -------------------- |
-| Utilities              | 9.0            | 28.5               | 0.32                 |
-| Industrials            | 7.3            | 36.9               | 0.2                  |
-| Information Technology | 7.3            | 56.2               | 0.13                 |
-| Financials             | 3.9            | 30.6               | 0.13                 |
-| Energy                 | 5.1            | 42.9               | 0.12                 |
-| Consumer Staples       | 3.3            | 28.9               | 0.11                 |
-| Materials              | 3.5            | 49.8               | 0.07                 |
-| Healthcare             | -8.7           | 42.4               | -0.2                 |
+| Utilities              | 7.7            | 28.9               | 0.27                 |
+| Information Technology | 10.4           | 56.3               | 0.18                 |
+| Industrials            | 5.9            | 36.8               | 0.16                 |
+| Consumer Staples       | 3.5            | 29.1               | 0.12                 |
+| Energy                 | 4.6            | 43.1               | 0.11                 |
+| Financials             | 3.0            | 30.7               | 0.1                  |
+| Materials              | 1.4            | 49.8               | 0.03                 |
+| Healthcare             | -7.6           | 42.6               | -0.18                |
 
 ### Q10. Market-cap leaders and their latest traded price
 
 | code | company_name           | sector_name            | market_cap_b_aud | latest_price |
 | ---- | ---------------------- | ---------------------- | ---------------- | ------------ |
-| CBA  | Commonwealth Bank      | Financials             | 289.2            | 167.19       |
-| BHP  | BHP                    | Materials              | 260.3            | 56.1         |
-| WBC  | Westpac                | Financials             | 136.3            | 35.59        |
-| ANZ  | Australia & New Zealan | Financials             | 110.4            | 38.72        |
-| WES  | Wesfarmers             | Consumer Discretionary | 83.2             | 73.33        |
-| MQG  | Macquarie Group        | Financials             | 78.4             | 230.55       |
-| NAB  | National Australia Ban | Financials             | 69.8             | 36.72        |
-| CSL  | CSL                    | Healthcare             | 67.4             | 193.9        |
+| CBA  | Commonwealth Bank      | Financials             | 289.2            | 165.0        |
+| BHP  | BHP                    | Materials              | 260.3            | 55.37        |
+| WBC  | Westpac                | Financials             | 136.3            | 34.65        |
+| ANZ  | Australia & New Zealan | Financials             | 110.4            | 37.97        |
+| WES  | Wesfarmers             | Consumer Discretionary | 83.2             | 74.83        |
+| MQG  | Macquarie Group        | Financials             | 78.4             | 225.75       |
+| NAB  | National Australia Ban | Financials             | 69.8             | 35.82        |
+| CSL  | CSL                    | Healthcare             | 67.4             | 193.81       |
