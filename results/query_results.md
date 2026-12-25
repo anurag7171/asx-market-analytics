@@ -5,13 +5,13 @@
 | sector_name            | companies | avg_1y_return_pct | best_pct | worst_pct |
 | ---------------------- | --------- | ----------------- | -------- | --------- |
 | Information Technology | 7         | 20.1              | 147.83   | -37.57    |
-| Utilities              | 7         | 7.1               | 15.63    | -3.62     |
+| Utilities              | 7         | 7.07              | 15.63    | -3.88     |
 | Energy                 | 11        | 6.56              | 63.74    | -58.93    |
 | Consumer Staples       | 7         | 5.2               | 28.11    | -31.91    |
 | Financials             | 36        | 3.45              | 54.43    | -69.96    |
 | Industrials            | 23        | 3.43              | 50.26    | -53.34    |
 | Materials              | 47        | -0.4              | 62.39    | -70.16    |
-| Healthcare             | 16        | -4.81             | 65.3     | -51.84    |
+| Healthcare             | 16        | -4.72             | 65.3     | -51.84    |
 
 ### Q2. Top 10 performers over the last year (RANK across the index)
 
@@ -30,14 +30,14 @@
 
 | code | trading_days | annual_volatility_pct |
 | ---- | ------------ | --------------------- |
-| 4DX  | 254          | 100.6                 |
-| CTD  | 254          | 100.5                 |
-| TUA  | 254          | 93.8                  |
-| EOS  | 254          | 91.1                  |
-| ZIP  | 254          | 89.0                  |
-| NXT  | 254          | 81.8                  |
-| OBM  | 254          | 81.0                  |
-| DRO  | 254          | 80.5                  |
+| 4DX  | 255          | 100.4                 |
+| CTD  | 255          | 100.3                 |
+| TUA  | 255          | 93.6                  |
+| EOS  | 255          | 90.9                  |
+| ZIP  | 255          | 88.9                  |
+| NXT  | 255          | 81.7                  |
+| OBM  | 255          | 80.9                  |
+| DRO  | 255          | 80.3                  |
 
 ### Q4. Biggest single-day moves using LAG (adjusted, so splits don't show up)
 
@@ -56,12 +56,12 @@
 
 | sector_name            | stocks_above_50d_ma |
 | ---------------------- | ------------------- |
-| Materials              | 36                  |
+| Materials              | 37                  |
 | Industrials            | 20                  |
 | Financials             | 18                  |
-| Real Estate            | 14                  |
+| Real Estate            | 13                  |
 | Healthcare             | 10                  |
-| Energy                 | 8                   |
+| Energy                 | 9                   |
 | Communication Services | 8                   |
 | Information Technology | 7                   |
 
@@ -95,27 +95,27 @@
 
 | sector_name            | avg_daily_turnover_m_a |
 | ---------------------- | ---------------------- |
-| Information Technology | 50.24                  |
-| Materials              | 49.71                  |
-| Financials             | 46.91                  |
-| Energy                 | 44.71                  |
-| Healthcare             | 37.32                  |
-| Consumer Staples       | 33.87                  |
-| Communication Services | 28.14                  |
-| Consumer Discretionary | 27.22                  |
+| Information Technology | 50.11                  |
+| Materials              | 49.61                  |
+| Financials             | 46.79                  |
+| Energy                 | 44.59                  |
+| Healthcare             | 37.22                  |
+| Consumer Staples       | 33.8                   |
+| Communication Services | 28.08                  |
+| Consumer Discretionary | 27.15                  |
 
 ### Q9. Risk-adjusted return by sector — return per unit of volatility
 
 | sector_name            | avg_return_pct | avg_volatility_pct | return_per_unit_risk |
 | ---------------------- | -------------- | ------------------ | -------------------- |
-| Information Technology | 20.1           | 56.2               | 0.36                 |
-| Utilities              | 7.1            | 29.4               | 0.24                 |
-| Consumer Staples       | 5.2            | 29.1               | 0.18                 |
-| Energy                 | 6.6            | 43.1               | 0.15                 |
-| Financials             | 3.5            | 30.8               | 0.11                 |
+| Information Technology | 20.1           | 56.1               | 0.36                 |
+| Utilities              | 7.1            | 29.3               | 0.24                 |
+| Consumer Staples       | 5.2            | 29.0               | 0.18                 |
+| Energy                 | 6.6            | 43.0               | 0.15                 |
+| Financials             | 3.5            | 30.9               | 0.11                 |
 | Industrials            | 3.4            | 36.4               | 0.09                 |
-| Materials              | -0.4           | 49.6               | -0.01                |
-| Healthcare             | -4.8           | 42.4               | -0.11                |
+| Materials              | -0.4           | 49.5               | -0.01                |
+| Healthcare             | -4.7           | 42.3               | -0.11                |
 
 ### Q10. Market-cap leaders and their latest traded price
 
