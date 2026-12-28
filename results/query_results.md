@@ -112,7 +112,7 @@
 | Utilities              | 7.1            | 29.3               | 0.24                 |
 | Consumer Staples       | 5.2            | 29.0               | 0.18                 |
 | Energy                 | 6.6            | 43.0               | 0.15                 |
-| Financials             | 3.5            | 30.9               | 0.11                 |
+| Financials             | 3.5            | 30.8               | 0.11                 |
 | Industrials            | 3.4            | 36.4               | 0.09                 |
 | Materials              | -0.4           | 49.5               | -0.01                |
 | Healthcare             | -4.7           | 42.3               | -0.11                |
