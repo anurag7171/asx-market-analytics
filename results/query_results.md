@@ -10,7 +10,7 @@
 | Consumer Staples       | 7         | 5.58              | 29.01    | -32.88    |
 | Financials             | 36        | 3.57              | 54.33    | -70.75    |
 | Industrials            | 23        | 3.19              | 48.45    | -46.43    |
-| Materials              | 47        | -0.57             | 61.39    | -72.76    |
+| Materials              | 47        | -1.09             | 61.39    | -72.76    |
 | Healthcare             | 16        | -3.54             | 70.24    | -49.73    |
 
 ### Q2. Top 10 performers over the last year (RANK across the index)
@@ -30,14 +30,14 @@
 
 | code | trading_days | annual_volatility_pct |
 | ---- | ------------ | --------------------- |
-| 4DX  | 254          | 100.6                 |
-| CTD  | 254          | 100.5                 |
-| TUA  | 254          | 93.8                  |
-| EOS  | 254          | 91.2                  |
-| ZIP  | 254          | 89.1                  |
-| NXT  | 254          | 82.0                  |
-| OBM  | 254          | 81.0                  |
-| DRO  | 254          | 80.5                  |
+| 4DX  | 255          | 100.4                 |
+| CTD  | 255          | 100.3                 |
+| TUA  | 255          | 93.7                  |
+| EOS  | 255          | 91.0                  |
+| ZIP  | 255          | 89.0                  |
+| NXT  | 255          | 81.8                  |
+| OBM  | 255          | 80.9                  |
+| DRO  | 255          | 80.3                  |
 
 ### Q4. Biggest single-day moves using LAG (adjusted, so splits don't show up)
 
@@ -56,8 +56,8 @@
 
 | sector_name            | stocks_above_50d_ma |
 | ---------------------- | ------------------- |
-| Materials              | 31                  |
-| Industrials            | 18                  |
+| Materials              | 32                  |
+| Industrials            | 19                  |
 | Financials             | 17                  |
 | Healthcare             | 11                  |
 | Real Estate            | 10                  |
@@ -95,27 +95,27 @@
 
 | sector_name            | avg_daily_turnover_m_a |
 | ---------------------- | ---------------------- |
-| Information Technology | 50.39                  |
-| Materials              | 49.76                  |
-| Financials             | 47.02                  |
-| Energy                 | 44.79                  |
-| Healthcare             | 37.36                  |
-| Consumer Staples       | 33.93                  |
-| Communication Services | 28.19                  |
-| Consumer Discretionary | 27.26                  |
+| Information Technology | 50.31                  |
+| Materials              | 49.91                  |
+| Financials             | 46.94                  |
+| Energy                 | 44.69                  |
+| Healthcare             | 37.29                  |
+| Consumer Staples       | 33.88                  |
+| Communication Services | 28.12                  |
+| Consumer Discretionary | 27.21                  |
 
 ### Q9. Risk-adjusted return by sector — return per unit of volatility
 
 | sector_name            | avg_return_pct | avg_volatility_pct | return_per_unit_risk |
 | ---------------------- | -------------- | ------------------ | -------------------- |
-| Information Technology | 22.3           | 56.2               | 0.4                  |
-| Utilities              | 9.5            | 29.5               | 0.32                 |
+| Information Technology | 22.3           | 56.1               | 0.4                  |
+| Utilities              | 9.5            | 29.4               | 0.32                 |
 | Consumer Staples       | 5.6            | 29.1               | 0.19                 |
-| Energy                 | 6.6            | 43.2               | 0.15                 |
-| Financials             | 3.6            | 30.9               | 0.12                 |
-| Industrials            | 3.2            | 36.7               | 0.09                 |
-| Materials              | -0.6           | 49.6               | -0.01                |
-| Healthcare             | -3.5           | 42.4               | -0.08                |
+| Energy                 | 6.6            | 43.1               | 0.15                 |
+| Financials             | 3.6            | 30.8               | 0.12                 |
+| Industrials            | 3.2            | 36.6               | 0.09                 |
+| Materials              | -1.1           | 49.3               | -0.02                |
+| Healthcare             | -3.5           | 42.3               | -0.08                |
 
 ### Q10. Market-cap leaders and their latest traded price
 
